@@ -1,0 +1,35 @@
+# データ・モデル（大容量）
+*.npy
+*.pth
+*.csv
+
+# ログ
+*.log
+
+# 画像・動画
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.MP4
+*.mov
+
+# Office
+*.pptx
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# その他
+*.txt
+
+# 自動生成・大容量フォルダ
+AlphaPose/
+preprocess/
+test/
+0419/output/
+0419/models/*.pth
+.claude/

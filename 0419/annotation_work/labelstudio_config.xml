@@ -1,0 +1,15 @@
+<View>
+  <Image name="image" value="$image" zoom="true" zoomControl="true" width="100%"/>
+  <KeyPointLabels name="kp" toName="image" strokeWidth="2" pointSize="medium">
+    <Label value="Left_thumb_tip"  background="#00CC00"/>
+    <Label value="Left_index_tip"  background="#00CC00"/>
+    <Label value="Left_middle_tip" background="#00CC00"/>
+    <Label value="Left_ring_tip"   background="#00CC00"/>
+    <Label value="Left_pinky_tip"  background="#00CC00"/>
+    <Label value="Right_thumb_tip"  background="#FF6600"/>
+    <Label value="Right_index_tip"  background="#FF6600"/>
+    <Label value="Right_middle_tip" background="#FF6600"/>
+    <Label value="Right_ring_tip"   background="#FF6600"/>
+    <Label value="Right_pinky_tip"  background="#FF6600"/>
+  </KeyPointLabels>
+</View>
